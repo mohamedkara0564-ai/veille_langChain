@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>LangChain</h1>
+        <p></p>
+    </header>
+    <main>
+        <section>
+            <h2>Qu’est-ce que LangChain ?</h2>
+            <p>    
+                LangChain est un cadre d’orchestration open source qui permet de développer des applications à l’aide de grands modèles de langage (LLM). 
+                Disponibles dans les bibliothèques basées sur Python et Javascript, les outils et API de LangChain simplifient le processus de création 
+                d’applications pilotées par LLM telles que chatbots et agents IA.
+            </p>
+        </section>
+        <section>
+            <h2> Comment fonctionne LangChain ?</h2>
+            <p>
+                Avec LangChain, les développeurs peuvent adapter un modèle de langage de manière flexible à des contextes métier spécifiques en désignant 
+                les étapes nécessaires pour produire le résultat souhaité.
+            </p>
+            <h3>Chaînes</h3>
+            <p>      
+                Les chaînes sont le principe fondamental qui sous-tend les divers composants de l’IA dans LangChain pour fournir des réponses sensibles au 
+                contexte. Une chaîne est une série d’actions automatisées allant de la requête de l’utilisateur à la sortie du modèle. Par exemple, les 
+                développeurs peuvent utiliser une chaîne pour :
+                <ul>
+                    <li>La connexion à différentes sources de données</li>
+                    <li>La génération de contenu unique</li>
+                    <li>La traduction de plusieurs langues</li>
+                    <li>La réponse aux questions des utilisateurs</li>
+                </ul>
+            </p>
+            <h3>Liens</h3>
+            <p>
+                Les chaînes sont faites de liens. Chaque action que les développeurs enchaînent pour former une séquence enchaînée est appelée lien. Grâce 
+                aux liens, les développeurs peuvent diviser les tâches complexes en plusieurs tâches plus petites. Voici des exemples de liens :
+                <ul>
+                    <li>Formatage des données saisies par l’utilisateur </li>
+                    <li>Envoi d’une requête à un LLM</li>
+                    <li>Extraction de données depuis le stockage dans le cloud</li>
+                    <li>Traduction d’une langue à l’autre</li>
+                </ul>
+
+                Dans le cadre LangChain, un lien accepte les entrées de l’utilisateur et les transmet aux bibliothèques LangChain pour traitement. LangChain 
+                permet également de réorganiser les liens pour créer différents flux de travail d’IA.
+            </p>
+            <h3>Présentation</h3>
+            <p>     
+                Pour utiliser LangChain, les développeurs installent le cadre en Python à l’aide de la commande suivante : <br>
+
+                pip install langchain
+            </p>
+            <p>
+                Les développeurs utilisent ensuite les blocs de construction de chaînes ou le LangChain Expression Language (LCEL) pour composer des chaînes 
+                à l’aide de commandes de programmation simples. La fonction chain() transmet les arguments d’un lien aux bibliothèques. La commande 
+                execute() récupère les résultats. Les développeurs peuvent transmettre le résultat du lien actuel au lien suivant ou le renvoyer comme 
+                résultat final. 
+
+                Vous trouverez ci-dessous un exemple de fonction de chaîne de chatbot qui renvoie les détails du produit dans plusieurs langues.<br>
+                chain([ <br>
+                retrieve_data_from_product_database().<br>
+                send_data_to_language_model().<br>
+                format_output_in_a_list().<br>
+                translate_output_in_target_language()<br>
+                ])
+            </p>
+        </section>
+        <section>
+            <h2>Quels sont les principaux composants de LangChain ?</h2>
+            <p>À l’aide de LangChain, les équipes logicielles peuvent créer des systèmes de modèles de langage sensibles au contexte avec les modules 
+                suivants.
+            </p>
+            <h3>Interface LLM</h3>
+            <p>
+                LangChain fournit des API avec lesquelles les développeurs peuvent se connecter et interroger des LLM à partir de leur code. Les développeurs 
+                peuvent interagir avec des modèles publics et propriétaires tels que GPT, Bard et PaLM avec LangChain en effectuant de simples appels d’API 
+                au lieu d’écrire du code complexe.  
+            </p>
+            <h3>Modèles d’invite</h3>
+            <p>
+                Les modèles d’invite sont des structures prédéfinies que les développeurs utilisent pour formater de manière cohérente et précise les 
+                requêtes pour les modèles d’IA. Les développeurs peuvent créer un modèle d’invite pour les applications de chatbot, quelques étapes 
+                d’apprentissage ou fournir des instructions spécifiques aux modèles de langage. De plus, ils peuvent réutiliser les modèles dans plusieurs 
+                applications et modèles de langage.
+            </p>
+            <h3>Agents</h3>
+            <p>
+                Les développeurs utilisent les outils et les bibliothèques fournis par LangChain pour composer et personnaliser des chaînes existantes pour 
+                des applications complexes. Un agent est une chaîne spéciale qui invite le modèle de langage à choisir la meilleure séquence en réponse à 
+                une requête. Lorsqu’ils utilisent un agent, les développeurs fournissent les informations de l’utilisateur, les outils disponibles et les 
+                étapes intermédiaires possibles pour atteindre les résultats souhaités. Le modèle de langage renvoie ensuite une séquence viable d’actions 
+                que l’application peut effectuer.
+            </p>
+            <h3>Modules de récupération</h3>
+            <p>
+                LangChain permet l’architecture de systèmes RAG avec de nombreux outils pour transformer, stocker, rechercher et récupérer des informations 
+                qui affinent les réponses des modèles de langage. Les développeurs peuvent créer des représentations sémantiques d’informations à l’aide 
+                d’intégrations de mots et les stocker dans des bases de données vectorielles locales ou dans le cloud.
+            </p>
+            <h1>Mémoire</h1>
+            <p>
+                Certaines applications de modèles de langage conversationnel affinent leurs réponses à l’aide d’informations rappelées lors d’interactions 
+                passées. LangChain permet aux développeurs d’inclure des capacités de mémoire dans leurs systèmes. Il prend en charge :
+                <ul>
+                    <li>Des systèmes de mémoire simples qui mémorisent les conversations les plus récentes. </li>
+                    <li>Des structures de mémoire complexes qui analysent les messages historiques pour renvoyer les résultats les plus pertinents. </li>
+                </ul>
+            </p>
+            <h3>Rappels</h3>
+            <p>
+                Les rappels sont des codes que les développeurs placent dans leurs applications pour enregistrer, surveiller et diffuser des événements 
+                spécifiques dans les opérations LangChain. Par exemple, les développeurs peuvent suivre le moment où une chaîne a été appelée pour la 
+                première fois et les erreurs rencontrées lors des rappels.
+            </p>
+            <h3>Cas d’utilisation de LangChain</h3>
+            <p>
+                Les applications d’IA conçues avec LangChain offrent une grande utilité pour une variété d’utilisations, des tâches simples de réponse à 
+                des questions et de génération de texte aux solutions plus complexes qui utilisent un LLM comme « moteur de raisonnement ».
+            </p>
+            <h3>Chatbots</h3>
+            <p>
+                Les chatbots font partie des utilisations les plus intuitives des LLM. LangChain peut être utilisé pour fournir un contexte pertinent selon 
+                la vocation des chatbots, mais aussi pour intégrer les chatbots dans les workflows et les canaux de communication existants, et ce avec leur 
+                propre API.
+            </p>
+            <h3>Synthèse</h3>
+            <p>
+                Les modèles de langage peuvent être chargés de résumer différents types de textes, allant de la synthèse d'articles académiques complexes et 
+                de transcriptions à la fourniture d'un résumé des e-mails entrants.
+            </p>
+            <h3>Réponse aux questions</h3>
+            <p>
+                En utilisant des documents spécifiques ou des bases de connaissances spécialisées (comme Wolfram, arXiv ou PubMed), les LLM peuvent récupérer 
+                des informations pertinentes et formuler des réponses utiles. S’ils sont finement réglés ou guidés par les prompts appropriés, certains LLM 
+                peuvent même répondre à bon nombre de questions sans informations externes.
+            </p>
+            <h3>Augmentation des données</h3>
+            <p>
+                Les LLM permettent de générer des données synthétiques utilisables à des fins de machine learning. Par exemple, on peut entraîner un LLM 
+                pour générer des échantillons supplémentaires qui imitent les points de données contenus dans un jeu de données d’entraînement.
+            </p>
+            <h3>Agents conversationnels</h3>
+            <p>
+                Intégrés aux bons workflows, les modules Agent de LangChain peuvent utiliser un LLM pour déterminer de manière autonome les prochaines étapes 
+                et agir en utilisant l'automatisation robotisée des processus (RPA).
+            </p>
+        </section>
+        <section>
+            <h2>Conlusion</h2>
+            <p>
+                LangChain facilite la plupart des cas d’utilisation des LLM et du traitement automatique du langage naturel (TAL): chatbots, recherche 
+                intelligente, réponse aux questions, services de synthèse et agents IA permettant l’ automatisation robotisée des processus.
+            </p>
+        </section>
+    </main>
+</body>
+</html>
